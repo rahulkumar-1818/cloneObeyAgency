@@ -1,0 +1,570 @@
+* {
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+  font-family: "Plain Light";
+  color: white;
+}
+html,
+body {
+  overflow-x: hidden;
+  height: 100%;
+  width: 100%;
+  background-color: #151515;
+}
+
+/********* loader**********/
+#loader {
+  height: 100%;
+  width: 100%;
+  position: fixed;
+  z-index: 99;
+  background-color: #0b0b0b;
+  padding: 25vh 10vw;
+  overflow-x: hidden;
+}
+.line {
+  height: fit-content;
+  margin-bottom: 5px;
+  overflow: hidden;
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 3vw;
+}
+.line .number {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 1.2vw;
+}
+.line .number h5,
+.line .number h6 {
+  font-size: 4.2vw;
+  font-weight: 150;
+  font-family: "silk serif";
+}
+.line .number h5 {
+  width: 5vw;
+  margin: 0.8vw;
+  text-align: right;
+}
+#loader .line h1 {
+  text-transform: uppercase;
+  font-size: 6.5vw;
+  font-weight: 900;
+}
+.line h2 {
+  font-size: 5vw;
+  text-transform: uppercase;
+  animation: anime 2s linear 0.3s infinite normal;
+  animation-iteration-count: infinite;
+}
+@keyframes anime {
+  0% {
+    font-family: "Plain Light";
+    -webkit-text-stroke: 1px #fff;
+    color: #fff;
+    font-weight: 500;
+    opacity: 1;
+  }
+  47% {
+    font-family: "Plain Light";
+    -webkit-text-stroke: 1px #fff;
+    color: #fff;
+    font-weight: 500;
+    opacity: 0;
+  }
+  50% {
+    font-family: "silk serif";
+    -webkit-text-stroke: 1px #fff;
+    color: transparent;
+    font-weight: 500;
+    opacity: 1;
+  }
+  100% {
+    font-family: "silk serif";
+    -webkit-text-stroke: 1px #fff;
+    color: transparent;
+    font-weight: 500;
+    opacity: 0;
+  }
+}
+/*************main*******/
+
+#main {
+  position: relative;
+  background-color: #151515;
+}
+/*********** page1*************/
+#page1 {
+  height: 100vh;
+  width: 97vw;
+  background-color: #151515;
+}
+/**************navbar*******************/
+#page1 nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 2.3vw 5.5vw;
+}
+nav ul {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  list-style-type: none;
+}
+nav ul li a {
+  text-decoration: none;
+  margin-right: 2.7vw;
+  text-transform: capitalize;
+  font-size: 1.1vw;
+  font-weight: 500;
+}
+/*************hero-section******************/
+#page1 .hero {
+  width: 72%;
+  margin-left: 25%;
+  height: fit-content;
+
+  display: flex;
+  align-items: center;
+  position: relative;
+  z-index: 9999;
+}
+
+#page1 .hero h1 {
+  font-size: 7.2vw;
+  line-height: 7.2vw;
+  text-transform: uppercase;
+  height: fit-content;
+  overflow: hidden;
+}
+#page1 #hero1::before {
+  content: "01";
+  top: 0;
+  left: -6vw;
+  position: absolute;
+  font-size: 3vw;
+  font-family: "silk serif";
+  z-index: 9999;
+
+  font-weight: 100;
+}
+.hero:nth-child(2) {
+  margin-top: 15vh;
+}
+.hero:nth-child(4) {
+  display: flex;
+}
+
+#page1 .hero h2 {
+  font-size: 7.2vw;
+
+  line-height: 7.2vw;
+  text-transform: uppercase;
+  border-bottom: 0.5vw solid #fff;
+  padding-bottom: 0.8vw;
+  transition: all ease0.3s;
+}
+#page1 .hero h2:hover {
+  -webkit-text-stroke: 1px #fff;
+  color: transparent;
+  font-weight: 500;
+  border: transparent;
+}
+
+/***********page2****************/
+#page2 {
+  height: 100vh;
+  width: 100vw;
+}
+.video-box {
+  top: 30vh;
+  height: 60vh;
+  width: 70vw;
+  position: relative;
+  left: 27%;
+  background-image: url(Showreel-2022-preview-1.jpg);
+  background-size: cover;
+  overflow: hidden;
+}
+.video-box video {
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+}
+.video-box img {
+  object-fit: cover;
+  height: 100%;
+  width: 100%;
+  position: absolute;
+  top: 0px;
+}
+.video-box #video-cursor {
+  height: 6vw;
+  width: 6vw;
+  background-color: #da7a0d;
+  border-radius: 50%;
+  position: absolute;
+  top: -1%;
+  left: 80%;
+  z-index: 9999;
+  mix-blend-mode: difference;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+#video-cursor i {
+  font-size: 5vh;
+}
+/***********************page3*****************************/
+#page3 {
+  height: max-content;
+  width: 100vw;
+  /* background-color: aqua; */
+  position: relative;
+  margin: 7vh 0;
+  margin-left: 2vw;
+  padding-right: 3vw;
+}
+#page3 .project-tittle {
+  margin-left: 30vw;
+  padding: 3vh 0;
+}
+#page3 h1 {
+  font-size: 6.5vw;
+  text-transform: uppercase;
+  font-weight: 500;
+}
+#page3 .underline {
+  height: 0.5vh;
+  background-color: #fff;
+  margin: 3.4vh 0;
+}
+#page3 .project-tittle h1::before {
+  content: "02";
+  top: 2vw;
+  left: 24vw;
+  position: absolute;
+  font-size: 3.2vw;
+  font-family: "silk serif";
+  font-weight: 100;
+}
+.img-main-box {
+  padding: 1vw 4vw;
+  position: relative;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  row-gap: 12vh;
+}
+.img-box:nth-child(2n) {
+  position: relative;
+  top: 10vh;
+  height: 78vh;
+}
+.img-box:nth-child(9) {
+  position: relative;
+  top: 40vh;
+}
+.img-box {
+  height: 70vh;
+  width: 27vw;
+  gap: 4vw;
+
+  position: relative;
+  overflow: hidden;
+}
+.img-box .discribe {
+  margin-top: 2vh;
+  display: flex;
+  justify-content: space-between;
+}
+
+.img-box img {
+  object-fit: cover;
+  height: 85%;
+  width: 100%;
+}
+.img-box .discribe p {
+  text-transform: capitalize;
+}
+.img-box hr {
+  margin: 2vh 0;
+  height: 0.2vh;
+  color: #fff;
+}
+
+.circle-box {
+  height: 45vh;
+  width: 45vh;
+  border-radius: 50%;
+  border: 2px solid gray;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 20vh;
+}
+.circle-box:hover i {
+  display: none;
+}
+.circle-box i {
+  font-size: 11vh;
+}
+#circle-box-2 i {
+  rotate: -45deg;
+}
+#circle-box-3 i {
+  rotate: -90deg;
+}
+#circle-box-3 {
+  position: relative;
+  right: -3vw;
+}
+.circle-box .circle-in p {
+  display: none;
+  color: #151515;
+  width: 80%;
+  text-align: center;
+}
+.circle-box .circle-in {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  height: 0;
+  width: 0;
+}
+
+.circle-box:hover .circle-in {
+  background-color: #fff;
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  transition: 0.16s;
+}
+.circle-box:hover .circle-in p {
+  display: block;
+}
+.circle-box-last {
+  margin-left: 42vw;
+  margin-top: 10vh;
+  background-color: #da7a0d;
+
+  height: 40vh;
+  width: 40vh;
+  border-radius: 50%;
+  border: 2px solid gray;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.circle-box-last {
+  font-size: 2.7vh;
+  text-transform: capitalize;
+  margin-top: 39vh;
+  margin-bottom: 0vh;
+}
+
+/*********************page4************************/
+#page4 #text-content {
+  width: 72vw;
+  background-color: black;
+  position: relative;
+  margin-left: 28%;
+  border-bottom: 1vh solid #fff;
+  margin-bottom: 5vh;
+}
+#page4 #text-content h1 {
+  padding: 5vh 0vw;
+  font-size: 6vw;
+  letter-spacing: 0.2vw;
+  text-transform: uppercase;
+  background-color: #151515;
+}
+#page4 #text-content h1::before {
+  content: "03";
+  top: 2vw;
+  left: -6vw;
+  position: absolute;
+  font-size: 3vw;
+  font-family: "silk serif";
+
+  font-weight: 100;
+}
+#page4 .underline {
+  height: 0.7vh;
+  background-color: white;
+}
+#page4 #text-content > p {
+  margin-top: 5vh;
+  font-size: 2.2vw;
+  width: 50%;
+  margin-bottom: 4vh;
+}
+
+#page4 #text-content .img-box {
+  display: flex;
+  gap: 2vw;
+  position: relative;
+
+  flex-direction: row;
+  width: 80%;
+}
+#page4 #text-content .img-box img {
+  width: 68%;
+}
+#page4 #text-content .img-box p {
+  font-size: 1.3vw;
+
+  width: 50%;
+}
+
+#page4 #text-content .blue-box {
+  width: 58%;
+  height: fit-content;
+  background-color: #3f7df4;
+  padding: 8% 5%;
+  position: relative;
+  bottom: 10vw;
+  right: -24vw;
+  z-index: 99999;
+}
+.blue-box .blue-box-elem {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 5% 0;
+  border-bottom: 0.5vh solid white;
+}
+.blue-box .blue-box-elem h3 {
+  font-size: 1.6vw;
+  font-weight: 500;
+  text-align: left;
+}
+.blue-box .blue-box-elem p {
+  width: 52%;
+  font-size: 1.2vw;
+}
+#page4 .hr {
+  height: 1.5px;
+  background-color: #fff;
+}
+/******************* page 5********************/
+#page5 {
+  height: 100vh;
+  width: 100%;
+  padding: 5vw 0px;
+
+  position: relative;
+}
+.scroll {
+  white-space: nowrap;
+  overflow: hidden;
+  display: flex;
+  flex-wrap: nowrap;
+}
+.scroll h1 {
+  font-size: 6vw;
+  -webkit-text-stroke: 1px #fff;
+  font-weight: 400;
+  text-transform: uppercase;
+  color: transparent;
+  display: inline-block;
+  margin-right: 3vw;
+  animation: scroll 12s linear 0.2s infinite normal;
+}
+
+.scroll-reverse {
+  white-space: nowrap;
+  overflow: hidden;
+  display: flex;
+  flex-wrap: nowrap;
+}
+.scroll-reverse h1 {
+  font-size: 6vw;
+  -webkit-text-stroke: 1px #fff;
+  font-weight: 400;
+  text-transform: uppercase;
+  color: transparent;
+  display: inline-block;
+  margin-right: 3vw;
+  animation: scroll 12s linear 0.2s infinite reverse;
+  animation: name duration timing-function delay iteration-count direction
+    fill-mode;
+}
+@keyframes scroll {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(calc(-100% - 3.05vw));
+  }
+}
+.scroll span,
+.scroll-reverse span {
+  font-style: italic;
+  font-family: "silk serif";
+  color: transparent;
+  -webkit-text-stroke: 1px #fff;
+}
+/************ page6******************/
+#page6 {
+  height: 100vh;
+  width: 70%;
+  position: relative;
+  margin: 5vh 0;
+  margin-left: 30%;
+  padding-right: 3vw;
+}
+#page6 h1 {
+  font-size: 6.3vw;
+  transition: all 0.3s ease-in;
+  line-height: 8vh;
+  text-transform: uppercase;
+  position: relative;
+}
+#page6 h1::before {
+  content: "04";
+  top: 0;
+  left: -6vw;
+  position: absolute;
+  font-size: 3vw;
+  font-family: "silk serif";
+
+  font-weight: 100;
+}
+#page6 h1:hover {
+  font-weight: 500;
+  font-family: "silk serif";
+  color: transparent;
+  -webkit-text-stroke: 1px #fff;
+}
+#page6 > .underline {
+  height: 1.5px;
+  background-color: #fff;
+  margin: 6vh 0 7vh 0;
+}
+footer {
+  display: flex;
+  align-items: flex-start;
+}
+footer .box {
+  width: 20%;
+}
+#page6 footer h6 {
+  font-size: 0.8vw;
+  margin-bottom: 2vw;
+  font-weight: 500;
+}
+#page6 footer h5 {
+  font-size: 1.2vw;
+  font-weight: 500;
+}
+#page6 .hr {
+  height: 2px;
+  background-color: #fff;
+  margin-top: 12vh;
+  margin-bottom: 6vh;
+}
